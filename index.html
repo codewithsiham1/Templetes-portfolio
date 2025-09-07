@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanta/0.5.24/vanta.net.min.js"></script>
+</head>
+<body>
+  <div id="vanta-bg"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <img class="logo" src="./image/siham.png" alt="Logo">
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+    <nav class="navbar">
+      <a href="#home" style="--i:1" class="active">Home</a>
+      <a href="#about" style="--i:2">About</a>
+      <a href="#skills" style="--i:3">Skill</a>
+      <a href="#portfolio" style="--i:4">Portfolio</a>
+      <a href="#services" style="--i:4">Services</a>
+      <a href="#contact" style="--i:5">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>Moudud Ahamed Siham</h1>
+      <h3>And I'm a <span class="text"></span></h3>
+      <p>
+        I'm a Frontend Developer with a passion<br/>
+        for building responsive and engaging web<br/>
+        interfaces. I aim to create clean, efficient, and<br/>
+        visually compelling user experiences.
+      </p>
+      <div class="home-sci">
+        <a href="https://www.facebook.com/md.moudud.ahamed.siham" style="--i:7"><i class='bx bxl-facebook'></i></a>
+        <a href="https://www.instagram.com/moudud_ahamed_siham?igsh=NTJtbDB1aTE4cDk2" style="--i:8"><i class='bx bxl-instagram'></i></a>
+        <a href="https://www.linkedin.com/in/md-moudud-siham-b63551346/" style="--i:9"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://github.com/codewithsiham1" style="--i:10"><i class='bx bxl-github'></i></a>
+      </div>
+      <a href="#" class="btn-box">Download Cv</a>
+    </div>
+    <div class="home-img">
+      <img src="./image/siham.jpg.png" alt="Siham">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <div class="glow-circle">
+        <img src="./image/siham.jpg.png" alt="Siham About">
+      </div>
+    </div>
+    <div class="about-text">
+      <h2>About <span>Me</span></h2>
+      <h4>Frontend Developer!</h4>
+      <p>
+        I'm a passionate frontend developer with a strong focus on building clean, modern, and responsive websites.
+        I specialize in translating creative ideas into interactive, user-friendly digital experiences that look great and perform flawlessly across all devices.<br><br>
+        My core strengths lie in writing clean, efficient code, designing intuitive user interfaces, and optimizing performance.
+        I pay attention to details, because small touches make a big difference.<br><br>
+        Whether creating from scratch or improving an existing project, I love turning challenges into elegant, functional solutions.
+      </p>
+      <a href="#" class="btn-box">More About Me</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <h1 class="sub-title">My <span class="subtitle-span">Services</span></h1>
+      <div class="services-list">
+        <div class="service-item">
+          <i class='bx bx-code-alt'></i>
+          <h2>Web Development</h2>
+          <p>I build responsive websites using HTML, CSS, JavaScript, and frameworks like React.</p>
+          <a href="#" class="read">Read More</a>
+        </div>
+        <div class="service-item">
+          <i class='bx bx-mobile-alt'></i>
+          <h2>Responsive Design</h2>
+          <p>I ensure your website looks great on all devices with mobile-first responsive layouts.</p>
+          <a href="#" class="read">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <h1 class="sub-title">My <span class="subtitle-span">Skills</span></h1>
+
+    <!-- Frontend Technologies -->
+    <div class="skills-group">
+      <h2>Frontend Technologies</h2>
+      <div class="skills-icons">
+        <div class="skill-item">
+          <i class='bx bxl-html5' style="color:#e34c26;"></i><p>HTML</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-css3' style="color:#264de4;"></i><p>CSS</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-tailwind-css' style="color:#38bdf8;"></i><p>Tailwind CSS</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-javascript' style="color:#f7df1e;"></i><p>JavaScript</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-react' style="color:#61dafb;"></i><p>React</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Backend Technologies -->
+    <div class="skills-group">
+      <h2>Backend Technologies</h2>
+      <div class="skills-icons">
+        <div class="skill-item">
+          <i class='bx bxl-nodejs' style="color:#339933;"></i><p>Node.js</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-firebase' style="color:#FFCA28;"></i><p>Firebase</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bx-server' style="color:#000000;"></i><p>Express.js</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-mongodb' style="color:#47A248;"></i><p>MongoDB</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tools -->
+    <div class="skills-group">
+      <h2>Tools</h2>
+      <div class="skills-icons">
+        <div class="skill-item">
+          <i class='bx bxl-visual-studio' style="color:#007ACC;"></i><p>VS Code</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-git' style="color:#f1502f;"></i><p>Git</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bxl-github' style="color:#ffffff;"></i><p>GitHub</p>
+        </div>
+        <div class="skill-item">
+          <i class='bx bx-code-block' style="color:#ff6c37;"></i><p>Postman</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Skills -->
+  <section class="professional-skills">
+    <div class="container1">
+      <h1 class="heading1">Professional Skills</h1>
+      <div class="skill-wrapper">
+        <div class="radial-bar">
+          <svg viewBox="0 0 200 200">
+            <circle class="background" cx="100" cy="100" r="80"></circle>
+            <circle class="progress creativity" cx="100" cy="100" r="80"></circle>
+          </svg>
+          <div class="percentage">90%</div>
+          <div class="text">Creativity</div>
+        </div>
+        <div class="radial-bar">
+          <svg viewBox="0 0 200 200">
+            <circle class="background" cx="100" cy="100" r="80"></circle>
+            <circle class="progress communication" cx="100" cy="100" r="80"></circle>
+          </svg>
+          <div class="percentage">90%</div>
+          <div class="text">Communication</div>
+        </div>
+        <div class="radial-bar">
+          <svg viewBox="0 0 200 200">
+            <circle class="background" cx="100" cy="100" r="80"></circle>
+            <circle class="progress problem-solving" cx="100" cy="100" r="80"></circle>
+          </svg>
+          <div class="percentage">75%</div>
+          <div class="text">Problem Solving</div>
+        </div>
+        <div class="radial-bar">
+          <svg viewBox="0 0 200 200">
+            <circle class="background" cx="100" cy="100" r="80"></circle>
+            <circle class="progress teamwork" cx="100" cy="100" r="80"></circle>
+          </svg>
+          <div class="percentage">80%</div>
+          <div class="text">Teamwork</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="portfolio">
+  <h2 class="sub-title">Latest <span class="subtitle-span">Projects</span></h2>
+  <div class="portfolio-container">
+    <div class="portfolio-box">
+      <img src="./image/Screenshot 2025-09-06 004820.png" alt="Bistro Boss Project">
+      <div class="portfolio-layer">
+        <h4>Bistro Boss</h4>
+        <p>At Bistro Boss, we believe food is more than just a meal – it’s an experience. Our mission is to serve flavorful dishes inspired by both traditional recipes and modern tastes.</p>
+        <a href="https://resshop-a427b.web.app"><i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <div class="portfolio-box">
+      <img src="./image/greenplant (2).png" alt="PlantNet Project">
+      <div class="portfolio-layer">
+        <h4>PlantNet</h4>
+        <p>PlantNet is a plant management and e-commerce platform built with the MERN stack, JWT auth, role-based dashboards, CRUD operations, Stripe payments, and email notifications.</p>
+        <a href="https://greenplantproject-cae48.web.app"><i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2 class="sub-title">Contact <span class="subtitle-span">Me!</span></h2>
+    <form class="contact-form">
+        <div class="input-box">
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="Full Address" required>
+        </div>
+        <div class="input-box">
+            <input type="number" placeholder="Mobile Number" required>
+            <input type="text" placeholder="Email Subject" required>
+        </div>
+        <textarea cols="10" rows="10" placeholder="Your Message" required></textarea>
+        <input type="submit" value="Send Message" class="btn-box">
+    </form>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-text">
+      <p>Copyright &copy; 2024 by Code | All Rights Reserved</p>
+    </div>
+    <div class="footer-iconTop">
+      <a href="#"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+    </div>
+  </footer>
+
+  <!-- Vanta JS -->
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      VANTA.NET({
+        el: "#vanta-bg",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200.00,
+        minWidth: 200.00,
+        scale: 1.00,
+        scaleMobile: 1.00,
+        color: 0x00ffff,
+        backgroundColor: 0x081b29
+      });
+    });
+  </script>
+  <script src="./main.js"></script>
+</body>
+</html>
